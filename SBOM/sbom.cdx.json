@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://jfs.sourceforge.net/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "jfsutils",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "jfsutils"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.1.15-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "be3f590f24d8d528aa72ad43f442fec8d0abc1f2601b9d8deda5db35101dc312"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "072e38a3271521af80d68939be9ef37d42f47a1a33d9bf6ec63ae6d7b5195aba"
+        }
+      ],
+      "purl": "pkg:rpm/jfsutils@1.1.15-1",
+      "type": "library",
+      "version": "1.1.15-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "244a15f64015ce3ea17e49bdf6e1a0fb4f9af92b82fa9e05aa64cb30b5f07a4d"
+        }
+      ],
+      "name": "jfsutils-1.1.15.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://jfs.sourceforge.net/project/pub/jfsutils-1.1.15.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "jfsutils-1.1.15.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "491c8e4b4d95cc296e4b87b730e252ce37dafbabaae48aa653ae002df26266f2"
+        }
+      ],
+      "name": "jfsutils-1.1.15-gcc10_fix-1.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.linuxfromscratch.org/patches/blfs/12.2/jfsutils-1.1.15-gcc10_fix-1.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "jfsutils-1.1.15-gcc10_fix-1.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://jfs.sourceforge.net/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "jfsutils",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "jfsutils"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.1.15-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "be3f590f24d8d528aa72ad43f442fec8d0abc1f2601b9d8deda5db35101dc312"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "072e38a3271521af80d68939be9ef37d42f47a1a33d9bf6ec63ae6d7b5195aba"
+        }
+      ],
+      "purl": "pkg:rpm/jfsutils@1.1.15-1",
+      "type": "library",
+      "version": "1.1.15-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

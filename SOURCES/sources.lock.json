@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "jfsutils-1.1.15.tar.gz",
+      "gost12": "7fc07886f28807bd3a9e05ba83b00c023429c68e96d944a46b84cd942cbbc8cc",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "jfsutils-1.1.15.tar.gz",
+      "remote_url": "https://jfs.sourceforge.net/project/pub/jfsutils-1.1.15.tar.gz",
+      "sha256": "244a15f64015ce3ea17e49bdf6e1a0fb4f9af92b82fa9e05aa64cb30b5f07a4d",
+      "size": 539148,
+      "token": "https://jfs.sourceforge.net/project/pub/jfsutils-1.1.15.tar.gz",
+      "wanted": "jfsutils-1.1.15.tar.gz"
+    },
+    {
+      "dst_name": "jfsutils-1.1.15-gcc10_fix-1.patch",
+      "gost12": "041a9d22fd82559db2e2ef0a878a679a697e024160d49fb081aa35b9b2894238",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "jfsutils-1.1.15-gcc10_fix-1.patch",
+      "remote_url": "https://www.linuxfromscratch.org/patches/blfs/12.2/jfsutils-1.1.15-gcc10_fix-1.patch",
+      "sha256": "491c8e4b4d95cc296e4b87b730e252ce37dafbabaae48aa653ae002df26266f2",
+      "size": 2476,
+      "token": "https://www.linuxfromscratch.org/patches/blfs/12.2/jfsutils-1.1.15-gcc10_fix-1.patch",
+      "wanted": "jfsutils-1.1.15-gcc10_fix-1.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "jfsutils",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.1.15-1",
+    "name": "jfsutils",
+    "release": "1",
+    "version": "1.1.15"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "jfsutils.spec",
+    "gost12": "7257d5a88a9899d7c1d07cb92977ab039ae0309f625b083a10fddf50c445f81f",
+    "preprocessed_sha256": "6e3d096afe0d5b85581f9feca2edd9b2d70d6f57a1cc49f8c08d4c80f369ae26",
+    "sha256": "be3f590f24d8d528aa72ad43f442fec8d0abc1f2601b9d8deda5db35101dc312"
+  }
+}
